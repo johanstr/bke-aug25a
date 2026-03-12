@@ -42,4 +42,27 @@ let current_player = 0;
 let score_player1 = 0;
 let score_player2 = 0;
 let current_round = 0;
-let 
+let elapsed_time_in_seconds = 0;
+let timer_id;
+
+/**
+ * Initialization of the game
+ */
+window.onload = function() {
+    // Alle benodigde elementen halen we nu binnen
+    element_turn_number = this.document.querySelector('.turn-player');
+    element_turn_image = this.document.querySelector('#img-turn-player');
+    element_game_button = this.document.querySelector('#game-button');
+    element_rounds_played = this.document.querySelector('.info-round p:last-child');
+    element_score_player1 = this.document.querySelector('#score-player-one');
+    element_score_player2 = this.document.querySelector('#score-player-two');
+    element_round_time = this.document.querySelector('.round-timer');
+
+    element_game_button.addEventListener('click', buttonClick );
+};
+
+function buttonClick(event) 
+{
+    // TODO: Coderen moet nog
+    console.log('Jippie.... er is geklikt op de button');
+}
